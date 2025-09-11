@@ -1,69 +1,57 @@
-# React + TypeScript + Vite
+# Habit Tracker Dashboard
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern web application for **habit management and tracking**, built with **React + TypeScript + Vite**.  
+This dashboard helps you create, manage, and track your habits, and visualize your progress over time using charts.  
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## ✨ Features
+- ✅ Add, edit, and delete habits  
+- 📊 Professional **charts and visualizations** (Bar, Area, Donut, Website Visits)  
+- 🗂 Organize and view all habits in one place  
+- 🧩 Modular design with reusable components  
+- 🌓 Modern, responsive UI  
+- ⚡️ High performance with **Vite**  
+- 🌐 State management with **React Context API**  
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+## 🛠️ Built With
+- [React]
+- [TypeScript]
+- [Vite] 
+- [Recharts] for data visualization  
+- [Tailwind CSS] for styling  
+- [Context Api] for state management  
 
-```js
-export default tseslint.config([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+---
 
-      // Remove tseslint.configs.recommended and replace with this
-      ...tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      ...tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      ...tseslint.configs.stylisticTypeChecked,
-
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+## 📂 Project Structure
+```
+src/
+ ┣ components/       # UI components and charts
+ ┣ context/          # Context API for state management
+ ┣ layouts/          # Main layouts (Navbar, Sidebar, ...)
+ ┣ pages/            # Core pages (Overview, AllHabits, AddNewHabit, EditHabit)
+ ┣ mock/             # Mock data
+ ┣ types/            # TypeScript types
+ ┣ main.tsx          # Entry point
+ ┗ vite-env.d.ts     # Vite environment settings
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+---
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+## 🚀 Getting Started
 
-export default tseslint.config([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+```bash
+# 1. Clone the repository
+git clone https://github.com/your-username/habit-tracker-dashboard.git
+
+# 2. Navigate into the project directory
+cd habit-tracker-dashboard
+
+# 3. Install dependencies
+npm install
+
+# 4. Start the development server
+npm run dev
